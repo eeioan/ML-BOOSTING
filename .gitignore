@@ -1,0 +1,4 @@
+*.ipynb_checkpoints
+**/.ipynb_checkpoints/
+better solution/submission_*.csv
+works-bad(Wrong Kross-Validation) /submission_*.csv
